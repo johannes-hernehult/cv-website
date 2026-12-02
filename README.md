@@ -58,9 +58,3 @@ Open `http://localhost:8080`.
 Configured for [Kamal](https://kamal-deploy.org/) in `config/deploy.yml`:
 
 - **Host**: `cv.jhernehult.com` (SSL via Kamal proxy)
-- **App port**: `8080`
-- **Healthcheck**: `GET /up` returns `200 ok`
-
-```sh
-kamal deploy
-```
