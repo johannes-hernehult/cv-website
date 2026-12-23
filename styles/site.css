@@ -493,20 +493,15 @@ header .links a:hover,
     }
 
     header .links a::after {
-        content: attr(href);
+        content: attr(data-print-label);
         display: block;
         font-size: 9pt;
         line-height: 1.25;
-        overflow-wrap: anywhere;
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
     }
 
     .print-button {
         display: none;
-    }
-
-    main a[href]::after {
-        content: " (" attr(href) ")";
-        font-size: 0.9em;
-        overflow-wrap: anywhere;
     }
 }
